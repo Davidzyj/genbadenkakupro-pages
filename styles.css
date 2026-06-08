@@ -1,0 +1,169 @@
+:root {
+  color-scheme: light;
+  --bg: #f2f4f1;
+  --panel: #fffdf8;
+  --ink: #16201d;
+  --muted: #58635f;
+  --brand: #143b40;
+  --line: #dde3de;
+  --soft: #e8eee9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--brand);
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.shell {
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0 56px;
+}
+
+.topbar,
+.hero,
+.panel,
+.link-grid a {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 14px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.brand img {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+}
+
+.nav-link {
+  white-space: nowrap;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 24px;
+  margin-top: 18px;
+}
+
+.app-icon {
+  width: 96px;
+  height: 96px;
+  border-radius: 20px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 800;
+}
+
+h1,
+h2 {
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+h2 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+}
+
+.lede {
+  max-width: 680px;
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.page-heading {
+  padding: 28px 0 10px;
+}
+
+.page-heading p {
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.link-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 18px 0;
+}
+
+.link-grid a {
+  display: block;
+  padding: 18px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.link-grid span {
+  display: block;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.link-grid small {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+}
+
+.panel {
+  padding: 20px;
+  margin-top: 14px;
+}
+
+.panel p {
+  margin: 8px 0 0;
+}
+
+@media (max-width: 640px) {
+  .hero,
+  .link-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 20px;
+  }
+}
+
